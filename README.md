@@ -7,10 +7,10 @@
 
   <p>
     <a href="https://github.com/clearpath-ext/clearpath-symbols/blob/main/LICENSE">
-      <img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square" alt="Creative Commons License"/>
+      <img src="badges/license-cc-by-nc-sa-4.0.svg" alt="Creative Commons License"/>
     </a>
     <a href="https://github.com/clearpath-ext/clearpath-symbols/blob/main/CONTRIBUTING.md">
-      <img src="https://img.shields.io/badge/Contributions-Welcome-7BC8A4?style=flat-square" alt="Contributions Welcome"/>
+      <img src="badges/contributions-welcome.svg" alt="Contributions Welcome"/>
     </a>
   </p>
 </div>
